@@ -1,0 +1,115 @@
+{
+  "language": "fr-FR",
+  "ttsGenerated": true,
+  "durationSec": 60.0,
+  "shots": [
+    {
+      "id": "shot01",
+      "index": 1,
+      "shotStart": 0.0,
+      "shotEnd": 5.0,
+      "captionStart": 0.22,
+      "captionEnd": 4.846,
+      "text": "Comment façonner un arbre de navire de plusieurs tonnes, quand aucun forgeron ne peut le soulever ?"
+    },
+    {
+      "id": "shot02",
+      "index": 2,
+      "shotStart": 5.0,
+      "shotEnd": 10.0,
+      "captionStart": 5.22,
+      "captionEnd": 9.92,
+      "text": "Novembre 1839. Près de Manchester, James Nasmyth esquisse une machine verticale dans son carnet."
+    },
+    {
+      "id": "shot03",
+      "index": 3,
+      "shotStart": 10.0,
+      "shotEnd": 15.0,
+      "captionStart": 10.22,
+      "captionEnd": 14.843,
+      "text": "Au Creusot, le Français François Bourdon bâtit déjà le premier modèle fonctionnel en 1840."
+    },
+    {
+      "id": "shot04",
+      "index": 4,
+      "shotStart": 15.0,
+      "shotEnd": 20.0,
+      "captionStart": 15.22,
+      "captionEnd": 19.842,
+      "text": "Les anciens marteaux à bascule frappaient de biais : plus le bloc était haut, plus le coup déviait."
+    },
+    {
+      "id": "shot05",
+      "index": 5,
+      "shotStart": 20.0,
+      "shotEnd": 25.0,
+      "captionStart": 20.22,
+      "captionEnd": 24.847,
+      "text": "La réponse est simple : dresser le cylindre à vapeur directement à la verticale de l'enclume."
+    },
+    {
+      "id": "shot06",
+      "index": 6,
+      "shotStart": 25.0,
+      "shotEnd": 30.0,
+      "captionStart": 25.22,
+      "captionEnd": 29.845,
+      "text": "Le tiroir automatique de Robert Wilson dose alors la vapeur avec une précision inédite."
+    },
+    {
+      "id": "shot07",
+      "index": 7,
+      "shotStart": 30.0,
+      "shotEnd": 35.0,
+      "captionStart": 30.22,
+      "captionEnd": 34.84,
+      "text": "La masse tombe bien droit, et l'acier brûlant s'écrase comme de l'argile chaude."
+    },
+    {
+      "id": "shot08",
+      "index": 8,
+      "shotStart": 35.0,
+      "shotEnd": 40.0,
+      "captionStart": 35.22,
+      "captionEnd": 39.843,
+      "text": "À l'intérieur du bloc, les fibres métalliques s'alignent et chassent les vides fragiles."
+    },
+    {
+      "id": "shot09",
+      "index": 9,
+      "shotStart": 40.0,
+      "shotEnd": 45.0,
+      "captionStart": 40.22,
+      "captionEnd": 44.9,
+      "text": "Un coussin de vapeur freine la chute : il fêle un œuf sans briser le verre."
+    },
+    {
+      "id": "shot10",
+      "index": 10,
+      "shotStart": 45.0,
+      "shotEnd": 50.0,
+      "captionStart": 45.22,
+      "captionEnd": 49.92,
+      "text": "Entre 1843 et 1856, Bridgewater livre environ 493 marteaux-pilons dans le monde."
+    },
+    {
+      "id": "shot11",
+      "index": 11,
+      "shotStart": 50.0,
+      "shotEnd": 55.0,
+      "captionStart": 50.22,
+      "captionEnd": 54.841,
+      "text": "Du coup oblique au coup vertical guidé, la forge entre dans l'industrie lourde."
+    },
+    {
+      "id": "shot12",
+      "index": 12,
+      "shotStart": 55.0,
+      "shotEnd": 60.0,
+      "captionStart": 55.22,
+      "captionEnd": 59.841,
+      "text": "Un seul cylindre inversé, et la force brute obéit enfin à la main humaine."
+    }
+  ]
+}

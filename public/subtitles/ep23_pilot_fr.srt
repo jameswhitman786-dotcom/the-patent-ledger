@@ -1,0 +1,47 @@
+1
+00:00:00,220 --> 00:00:04,846
+Comment façonner un arbre de navire de plusieurs tonnes, quand aucun forgeron ne peut le soulever ?
+
+2
+00:00:05,220 --> 00:00:09,920
+Novembre 1839. Près de Manchester, James Nasmyth esquisse une machine verticale dans son carnet.
+
+3
+00:00:10,220 --> 00:00:14,843
+Au Creusot, le Français François Bourdon bâtit déjà le premier modèle fonctionnel en 1840.
+
+4
+00:00:15,220 --> 00:00:19,842
+Les anciens marteaux à bascule frappaient de biais : plus le bloc était haut, plus le coup déviait.
+
+5
+00:00:20,220 --> 00:00:24,847
+La réponse est simple : dresser le cylindre à vapeur directement à la verticale de l'enclume.
+
+6
+00:00:25,220 --> 00:00:29,845
+Le tiroir automatique de Robert Wilson dose alors la vapeur avec une précision inédite.
+
+7
+00:00:30,220 --> 00:00:34,840
+La masse tombe bien droit, et l'acier brûlant s'écrase comme de l'argile chaude.
+
+8
+00:00:35,220 --> 00:00:39,843
+À l'intérieur du bloc, les fibres métalliques s'alignent et chassent les vides fragiles.
+
+9
+00:00:40,220 --> 00:00:44,900
+Un coussin de vapeur freine la chute : il fêle un œuf sans briser le verre.
+
+10
+00:00:45,220 --> 00:00:49,920
+Entre 1843 et 1856, Bridgewater livre environ 493 marteaux-pilons dans le monde.
+
+11
+00:00:50,220 --> 00:00:54,841
+Du coup oblique au coup vertical guidé, la forge entre dans l'industrie lourde.
+
+12
+00:00:55,220 --> 00:00:59,841
+Un seul cylindre inversé, et la force brute obéit enfin à la main humaine.

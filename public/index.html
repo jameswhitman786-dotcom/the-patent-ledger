@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Patent Ledger — EP 23 Pilot (Marteau-pilon à vapeur)</title>
+  <style>
+    @font-face {
+      font-family: "EB Garamond";
+      src: url("./fonts/EBGaramond12-Regular.otf") format("opentype");
+      font-weight: 400;
+      font-style: normal;
+      font-display: block;
+    }
+    @font-face {
+      font-family: "EB Garamond";
+      src: url("./fonts/EBGaramond12-Bold.otf") format("opentype");
+      font-weight: 700;
+      font-style: normal;
+      font-display: block;
+    }
+    @font-face {
+      font-family: "EB Garamond";
+      src: url("./fonts/EBGaramond12-Italic.otf") format("opentype");
+      font-weight: 400;
+      font-style: italic;
+      font-display: block;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #1a1815;
+      color: #f3ece0;
+      font-family: "EB Garamond", Georgia, serif;
+    }
+    body.render-mode {
+      overflow: hidden;
+      background: #f3ece0;
+    }
+    body.render-mode #hud {
+      display: none !important;
+    }
+    body.render-mode #stage {
+      width: 1920px;
+      height: 1080px;
+      max-width: none;
+      max-height: none;
+      box-shadow: none;
+      display: block;
+    }
+    .wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 16px;
+      gap: 12px;
+    }
+    body.render-mode .wrap {
+      padding: 0;
+      gap: 0;
+      align-items: flex-start;
+    }
+    #stage {
+      width: min(100%, 1280px);
+      height: auto;
+      aspect-ratio: 16 / 9;
+      background: #f3ece0;
+      box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+    }
+    #hud {
+      width: min(100%, 1280px);
+      background: #24211d;
+      border: 1px solid #3c362f;
+      border-radius: 10px;
+      padding: 12px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    button {
+      background: #332e28;
+      color: #f3ece0;
+      border: 1px solid #594f43;
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-family: inherit;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover { border-color: #d95a2b; color: #ffffff; }
+    #playBtn { background: #d95a2b; border-color: #d95a2b; color: #fff; font-weight: 700; min-width: 78px; }
+    #scrub { flex: 1; accent-color: #d95a2b; min-width: 240px; }
+    #timeLabel { font-size: 16px; opacity: 0.9; min-width: 230px; text-align: right; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <canvas id="stage" width="1920" height="1080"></canvas>
+    <div id="hud">
+      <div class="row">
+        <button id="playBtn">Lire</button>
+        <input id="scrub" type="range" min="0" max="60" step="0.04" value="0" />
+        <span id="timeLabel">0.00s / 60s · Planche 1/12</span>
+      </div>
+      <div class="row">
+        <button data-shot="0">01 Macro</button>
+        <button data-shot="1">02 Nasmyth</button>
+        <button data-shot="2">03 Creusot</button>
+        <button data-shot="3">04 Bascule</button>
+        <button data-shot="4">05 Cylindre</button>
+        <button data-shot="5">06 Tiroir</button>
+        <button data-shot="6">07 Impact</button>
+        <button data-shot="7">08 Fibres</button>
+        <button data-shot="8">09 Œuf</button>
+        <button data-shot="9">10 493</button>
+        <button data-shot="10">11 Split</button>
+        <button data-shot="11">12 Fin</button>
+      </div>
+    </div>
+  </div>
+  <audio id="masterAudio" src="./audio/ep23/master_mix_14lufs.wav" preload="auto"></audio>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

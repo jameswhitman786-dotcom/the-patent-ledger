@@ -1,0 +1,9 @@
+node_modules/
+dist/
+out/*.mp4
+out/frames/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*

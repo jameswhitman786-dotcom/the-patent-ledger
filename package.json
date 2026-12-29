@@ -1,0 +1,20 @@
+{
+  "name": "the-patent-ledger-studio",
+  "version": "1.0.0",
+  "description": "Lightweight HTML5 Canvas/SVG + TypeScript + FFmpeg antique engineering documentary production engine (The Patent Ledger).",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "node scripts/render/build.mjs",
+    "preview": "node scripts/render/serve.mjs",
+    "audio:ep23": "python3 scripts/audio/generate_ep23_audio.py",
+    "thumb:ep23": "python3 scripts/thumbnails/generate_ep23_thumbnail.py",
+    "render:ep23": "node scripts/render/build.mjs && node scripts/render/render-cdp.mjs --duration 60 --fps 24 --out out/ep23_pilot_60s_fr.mp4",
+    "qc:ep23": "python3 scripts/validation/qc_video.py out/ep23_pilot_60s_fr.mp4"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.7.3"
+  }
+}
